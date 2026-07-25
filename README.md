@@ -94,6 +94,11 @@ Library-Management-System/
 
 ---
 
+## Screenshots
+* Main menu:
+<img width="534" height="605" alt="image" src="https://github.com/user-attachments/assets/3c99be12-b0db-451a-a5d2-774faa56dbee" />
+
+
 ##  Future Improvements
 
 -  Graphical User Interface (Tkinter/CustomTkinter)
